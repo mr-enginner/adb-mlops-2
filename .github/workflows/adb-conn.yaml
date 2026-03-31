@@ -3,7 +3,7 @@ name: Databricks CLI via Key Vault
 on:
   push:
     branches:
-      - master   # change if needed
+      - master
 
 permissions:
   id-token: write
